@@ -87,6 +87,9 @@ After refreshing a page, you can view translated texts directly on the Magento s
 - Q: How do I troubleshoot synchronization issues?
 - A: Ensure that your API token and project ID are correct and that the required language keys exist in Lokalise. You can also check Magento logs file  for any error messages, the log file is located at Magento root/var/log/at_lokalise.log.
 
+- Q: How do I apply changes I made in Lokalise Translation in Magento?
+- A: You can apply changes by purging the Translation Cache either in the Magento back office or via CLI using the command: $ bin/magento c:f translate.
+
 ## Support
 For any issues or questions, please open a GitHub issue or contact me at [anass1touati@gmail.com](mailto:anass1touati@gmail.com).
 
